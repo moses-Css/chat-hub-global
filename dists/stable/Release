@@ -1,0 +1,15 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Wed, 23 Dec 2026 03:14:36 +0000
+Label: NotchChat
+Origin: NotchChat
+Suite: stable
+SHA256:
+ cb56e593934f43143781d1c203fd486da9ada2d732954a36fc7976f4346bc892              567 main/binary-amd64/Packages
+ 87ce8692c1dbbd34670c935757b427f69b7f70e47de05b03896b6b59e2801fdd              383 main/binary-amd64/Packages.gz
+ cb8cc3abf05522ab2db3caf244494b0c614bd6a72b660cff35c842e32d24df5b               87 main/binary-amd64/Release
+SHA512:
+ 70e5df9cb95ac068840a829b57e24dd7b73c41e433990dd2a73f7d58db57ce88725e9ec1dada2306b6b645979ef2907ea3477bb7acfa452489d091ccba135348              567 main/binary-amd64/Packages
+ 5e0a1decfe5ebd3747acf9a10f871d3ec85f141e7b7940531b401a4b9bde2ad3661fcf2fbe24ad7ba0879655ceab844ecdaa52e51b2521eb5be35b61757059d3              383 main/binary-amd64/Packages.gz
+ c82e00cd3e0f9f14cd0717edd2a24c4947d3c097058ba7801e6a520686d3158065d32ff4b60d9035af63070c31f5f2978ec3d3d5b9bdde09b34fb03b994d03a8               87 main/binary-amd64/Release

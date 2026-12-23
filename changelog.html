@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Changelog | NotchChat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main_content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16">
+            <path d="M5 6h14a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3H10l-4.5 3.5a.6.6 0 0 1-.95-.48V18H5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="brand-name">NotchChat</span>
+      </a>
+
+      <div class="header-search-wrap">
+        <svg class="header-search-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.9" />
+          <path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M20 20l-3.5-3.5" />
+        </svg>
+        <input id="changelog_search_input" class="header-search-input" type="search" placeholder="Search releases..." aria-label="Filter changelog releases" autocomplete="off">
+        <span class="header-kbd" aria-hidden="true">CTRL K</span>
+      </div>
+
+      <div class="header-right">
+        <nav class="primary-nav" aria-label="Primary">
+          <a class="nav-link" href="index.html">Overview</a>
+          <a class="nav-link" href="changelog.html" aria-current="page">Changelog</a>
+        </nav>
+        <a class="nav-cta-btn" href="download.html">
+          <span>Download</span>
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14" />
+          </svg>
+        </a>
+        <button id="mobile_menu_btn" class="mobile-menu-btn" type="button" popovertarget="mobile_nav_popover" popovertargetaction="toggle" aria-label="Open navigation menu" aria-controls="mobile_nav_popover">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile_nav_popover" class="mobile-nav-popover" popover="auto" aria-label="Mobile navigation">
+      <ul class="mobile-nav-list">
+        <li><a href="index.html">Overview</a></li>
+        <li><a href="download.html">Download</a></li>
+        <li><a href="changelog.html" aria-current="page">Changelog</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main_content" class="page-main" tabindex="-1">
+    <div class="changelog-shell">
+      <div class="changelog-content">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Docs</a>
+          <span aria-hidden="true">&gt;</span>
+          <span>Changelog</span>
+        </nav>
+
+        <h1 class="page-title">Changelog</h1>
+        <p class="page-subtitle">
+          Track updates, UI refinements, and fixes across NotchChat.
+        </p>
+
+        <div id="filter_tabs_bar" class="filter-tabs-bar" role="group" aria-label="Filter release scope">
+          <button class="filter-tab" type="button" data-scope="all" aria-pressed="true">All</button>
+          <button class="filter-tab" type="button" data-scope="app" aria-pressed="false">App &amp; Settings</button>
+          <button class="filter-tab" type="button" data-scope="overlay" aria-pressed="false">Overlay</button>
+          <button class="filter-tab" type="button" data-scope="packaging" aria-pressed="false">APT &amp; Packaging</button>
+        </div>
+
+        <div class="changelog-toolbar">
+          <div class="rollout-note">
+            <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.9" />
+              <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 11v5M12 7.5h.01" />
+            </svg>
+            <span>Signed updates ship via APT repository.</span>
+          </div>
+
+          <button id="btn_toggle_all" class="toolbar-toggle-btn" type="button" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+              <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6" />
+            </svg>
+            <span class="label-expand">Expand all</span>
+            <span class="label-collapse">Collapse all</span>
+          </button>
+        </div>
+
+        <div id="release_list" class="release-list">
+          <article id="rel_1_3_0" class="release-entry" data-scopes="app overlay packaging">
+            <div class="release-meta">
+              <a class="release-version-link" href="#rel_1_3_0">v1.3.0</a>
+              <span class="release-tag">Latest</span>
+              <time class="release-date" datetime="2026-12-23">23 Dec 2026</time>
+            </div>
+
+            <div class="release-card">
+              <h2 class="release-headline">Call island, themes, popup modes, and a steadier notch</h2>
+              <p class="release-summary">
+                Answer calls from the notch, choose your own theme and popup behavior, and drag, open, and close bubbles without the blinking and clipping of earlier versions.
+              </p>
+
+              <div class="release-accordions">
+                <details class="change-group" data-group-scope="app overlay">
+                  <summary class="change-summary">
+                    <span class="change-summary-title">New Features <span class="change-count">(10)</span></span>
+                    <svg class="change-chevron" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+                      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6" />
+                    </svg>
+                  </summary>
+                  <ul class="change-items">
+                    <li class="change-item" data-scope="overlay"><strong>Call Island:</strong> Incoming WhatsApp and Teams calls appear on the notch with caller name and avatar, Accept and Decline, then mute, video, and end-call controls with a live timer and compact mode.</li>
+                    <li class="change-item" data-scope="app"><strong>Call Ringtones:</strong> Four call ringtone presets or your own trimmed MP3, with separate volume and on/off control, plus test calls for WhatsApp and Teams.</li>
+                    <li class="change-item" data-scope="app"><strong>Preferences &amp; Themes:</strong> Light and dark themes, one-click theme presets, and custom colors for sender, reply, backdrop, and call surfaces with a color wheel and live preview.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Notification Popup Modes:</strong> Choose Auto-hide (2 to 30 seconds), Stay open, or Notch only.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Bubble Backdrop:</strong> Optional solid backdrop behind the conversation with adjustable opacity.</li>
+                    <li class="change-item" data-scope="app"><strong>Profile Rail Controls:</strong> Adjust avatar size, spacing, and how many profiles stack on the notch.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Privacy Mode:</strong> Blurs message text and caller details in bubbles while you share your screen.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Reaction Bubbles:</strong> Message reactions get their own bubble with the emoji and the message they refer to.</li>
+                    <li class="change-item" data-scope="app"><strong>New Screen Effects:</strong> Added Ambient Wash and Lotus Light, plus a Surprise Mix option for priority contacts.</li>
+                    <li class="change-item" data-scope="app"><strong>Delete All Data &amp; Log Out:</strong> Clears sessions, contacts, local backups, custom audio, preferences, and logs from this computer in one confirmed step.</li>
+                  </ul>
+                </details>
+
+                <details class="change-group" data-group-scope="app overlay packaging">
+                  <summary class="change-summary">
+                    <span class="change-summary-title">Improvements <span class="change-count">(7)</span></span>
+                    <svg class="change-chevron" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+                      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6" />
+                    </svg>
+                  </summary>
+                  <ul class="change-items">
+                    <li class="change-item" data-scope="overlay"><strong>Tidier Chat Bubbles:</strong> More space between senders, clearer name labels, and a soft fade where long conversations scroll under the title.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Names on Hover:</strong> Hovering an avatar now shows the contact name when the notch is closed too, placed on whichever side has room.</li>
+                    <li class="change-item" data-scope="app"><strong>Safer Replies:</strong> Replies stop and offer Open when several chats share a name or the active chat changes, and an unconfirmed send is flagged instead of being sent twice.</li>
+                    <li class="change-item" data-scope="app"><strong>Read Status Sync:</strong> Chats are marked as read after you reply, and bubbles close when you open that conversation in the Hub.</li>
+                    <li class="change-item" data-scope="app"><strong>Broader Backups:</strong> Backups now include call ringtones and preferences, with a warning before exporting contact data.</li>
+                    <li class="change-item" data-scope="app"><strong>Private Logs &amp; Stricter Permissions:</strong> Log entries are sanitized, and chat pages only get browser permissions and navigation on approved WhatsApp and Teams addresses.</li>
+                    <li class="change-item" data-scope="packaging"><strong>Sandbox Always On:</strong> Removed the automatic <code>--no-sandbox</code> fallback from the packaged launcher; the installer now sets up the Chromium sandbox helper.</li>
+                  </ul>
+                </details>
+
+                <details class="change-group" data-group-scope="overlay">
+                  <summary class="change-summary">
+                    <span class="change-summary-title">Fixes <span class="change-count">(4)</span></span>
+                    <svg class="change-chevron" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+                      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6" />
+                    </svg>
+                  </summary>
+                  <ul class="change-items">
+                    <li class="change-item" data-scope="overlay"><strong>Blink on Drop:</strong> Avatars and the reply input no longer vanish for a moment when you drop the notch in a new place.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Clipping While Dragging and Closing:</strong> Content position and window shape now update in step, so avatars no longer jump or get cut off.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Duplicate Group Messages:</strong> A WhatsApp group message announced twice no longer appears as a second bubble with the sender name inside the text.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Cut-Off Name Labels:</strong> The contact name shown on hover is no longer clipped at the edge of the notch.</li>
+                  </ul>
+                </details>
+              </div>
+            </div>
+          </article>
+
+          <article id="rel_1_2_0" class="release-entry" data-scopes="app overlay packaging">
+            <div class="release-meta">
+              <a class="release-version-link" href="#rel_1_2_0">v1.2.0</a>
+              <time class="release-date" datetime="2026-12-16">16 Dec 2026</time>
+            </div>
+
+            <div class="release-card">
+              <h2 class="release-headline">NotchChat branding, pinned contacts, @mention highlights, JSON backup, and flicker-free drag</h2>
+              <p class="release-summary">
+                Rebrands the app to NotchChat while preserving user storage, adds floating pinned contacts, verified @mention highlights, clickable media and group typing bubbles, a redesigned Settings drawer with local JSON backup and App Info update checks, and eliminates cross-monitor drag and animation flicker.
+              </p>
+
+              <div class="release-accordions">
+                <details class="change-group" data-group-scope="app overlay">
+                  <summary class="change-summary">
+                    <span class="change-summary-title">New Features <span class="change-count">(7)</span></span>
+                    <svg class="change-chevron" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+                      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6" />
+                    </svg>
+                  </summary>
+                  <ul class="change-items">
+                    <li class="change-item" data-scope="app"><strong>Floating Pinned Contacts &amp; Sync:</strong> Pin or unpin contacts via Settings or avatar context menu, keep standby avatars on the dock, and optionally mirror WhatsApp Web pinned chats.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Avatar Context Menu:</strong> Right-click any floating avatar to pin/unpin, open the chat, or dismiss directly.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Verified Mention Highlighting:</strong> Highlights tagged names in green (WhatsApp) or purple (Teams) across multi-word, punctuation, emoji-prefixed, and phone tags with local mention memory, while keeping plain <code>@text</code> and emails unhighlighted.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Clickable Media &amp; Group Typing:</strong> Clickable sticker, photo, video, voice note, and file pills with tailored icons, plus group member avatars, names above bubbles, and per-member typing indicators.</li>
+                    <li class="change-item" data-scope="app"><strong>Local JSON Config Backup &amp; Restore:</strong> Export and import preferences, sound rules, audio clips, and pinned contacts inside a local backup folder with a Last saved summary accordion, overwrite confirmation dialog, and Material 3 snackbar feedback.</li>
+                    <li class="change-item" data-scope="app"><strong>App Info &amp; Update Checker:</strong> Inspect app version and last update date, check for newer APT releases, open the website, or copy terminal upgrade commands.</li>
+                    <li class="change-item" data-scope="app"><strong>Hub Window Controls:</strong> Added toggles for keeping the Chat Hub always on top and visible across all workspaces.</li>
+                  </ul>
+                </details>
+
+                <details class="change-group" data-group-scope="app overlay packaging">
+                  <summary class="change-summary">
+                    <span class="change-summary-title">Improvements <span class="change-count">(6)</span></span>
+                    <svg class="change-chevron" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+                      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6" />
+                    </svg>
+                  </summary>
+                  <ul class="change-items">
+                    <li class="change-item" data-scope="app"><strong>NotchChat Rebrand &amp; Palette:</strong> Updated Hub, splash screen, Settings titles, and WhatsApp accent color (<code>#25D366</code>).</li>
+                    <li class="change-item" data-scope="overlay"><strong>Free Custom Drag &amp; Wave Origins:</strong> Drag overlays smoothly across screen edges or switch between corner/center presets, with visual sound effects anchored to the current notch position.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Sequential Entrance &amp; Center Layout:</strong> Added active rail indicator, aligned horizontal center layout, staggered head bounce, bubble, and input unmask sequence, and removed static helper text under the input.</li>
+                    <li class="change-item" data-scope="app"><strong>Consolidated Settings Drawer:</strong> Organized into Notifications &amp; sounds (merged Audio Library), Display &amp; position, Contacts &amp; priority (merged Pins &amp; VIP rules), Quick actions, and App info.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Live Open-Chat Watchers:</strong> Added <code>#pane-side</code> and <code>#main</code> DOM observers with background throttling disabled for reliable message, avatar, and tag detection.</li>
+                    <li class="change-item" data-scope="packaging"><strong>Desktop &amp; APT Package Branding:</strong> Updated desktop launcher entries and Linux package metadata for NotchChat while keeping the <code>custom-notification</code> package ID.</li>
+                  </ul>
+                </details>
+
+                <details class="change-group" data-group-scope="app overlay">
+                  <summary class="change-summary">
+                    <span class="change-summary-title">Fixes <span class="change-count">(8)</span></span>
+                    <svg class="change-chevron" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+                      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6" />
+                    </svg>
+                  </summary>
+                  <ul class="change-items">
+                    <li class="change-item" data-scope="app"><strong>Preserved User Data Storage:</strong> Locked <code>userData</code> paths so existing preferences, pins, and sessions remain intact after renaming.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Flicker-Free Drag &amp; Drop:</strong> Kept overlay bounds constant with dynamic <code>setShape</code> updates, viewport edge clamping, and two-frame commit sync so dragging and switching corners stays smooth without closing bubbles.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Minimize-All Auto Restore:</strong> Restores hidden overlay bubbles when incoming messages arrive after minimizing all windows (<code>Ctrl+Super+D</code>).</li>
+                    <li class="change-item" data-scope="overlay"><strong>WhatsApp Filter Sync Guard:</strong> Prevented pinned contacts from disappearing when filter chips or chat search are active in WhatsApp Web.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Group Sender &amp; Call Parsing:</strong> Stripped duplicate member prefixes (including emoji-prefixed and multi-word contact names), ignored plain <code>name: text</code> lines, and routed group calls to their group chat.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Teams Avatar Accuracy:</strong> Fixed 1:1 Microsoft Teams contacts incorrectly receiving group badges instead of profile avatars.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Duplicate Bubble Suppression:</strong> Scoped <code>uniqueDomNode</code> handling strictly to open-chat notifications and improved duplicate tracking.</li>
+                    <li class="change-item" data-scope="app"><strong>Settings Navigation &amp; Overflow:</strong> Fixed contact picker dropdown clicks jumping screens and added ellipsis truncation for long clip and display names.</li>
+                  </ul>
+                </details>
+              </div>
+            </div>
+          </article>
+
+          <article id="rel_1_1_1" class="release-entry" data-scopes="app overlay packaging">
+            <div class="release-meta">
+              <a class="release-version-link" href="#rel_1_1_1">v1.1.1</a>
+              <time class="release-date" datetime="2026-12-15">15 Dec 2026</time>
+            </div>
+
+            <div class="release-card">
+              <h2 class="release-headline">Always-on-top fix, duplicate alert suppression, and Debian compatibility</h2>
+              <p class="release-summary">
+                Enforces reliable topmost stacking, blocks redundant native WhatsApp/Teams notifications, and switches Debian compression for broad compatibility.
+              </p>
+
+              <div class="release-accordions">
+                <details class="change-group" data-group-scope="app overlay packaging">
+                  <summary class="change-summary">
+                    <span class="change-summary-title">Improvements <span class="change-count">(3)</span></span>
+                    <svg class="change-chevron" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+                      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6" />
+                    </svg>
+                  </summary>
+                  <ul class="change-items">
+                    <li class="change-item" data-scope="overlay"><strong>Topmost Stacking:</strong> Kept overlay bubbles pinned above active apps with <code>screen-saver</code> level.</li>
+                    <li class="change-item" data-scope="app"><strong>Duplicate Alert Block:</strong> Silenced redundant browser desktop popups and double audio from WhatsApp and Teams.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Scrollable Avatar Rail:</strong> Vertical scroll support when stacking more than 7 chats.</li>
+                  </ul>
+                </details>
+
+                <details class="change-group" data-group-scope="overlay packaging">
+                  <summary class="change-summary">
+                    <span class="change-summary-title">Fixes <span class="change-count">(3)</span></span>
+                    <svg class="change-chevron" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+                      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6" />
+                    </svg>
+                  </summary>
+                  <ul class="change-items">
+                    <li class="change-item" data-scope="packaging"><strong>Debian Package Extraction:</strong> Switched <code>dpkg-deb</code> to <code>xz</code> compression to avoid <code>zstd</code> errors.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Pinned Reply Routing:</strong> Fixed "Target chat could not be opened" for pinned contacts.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Line Break Formatting:</strong> Preserved multiline formatting inside bubble messages.</li>
+                  </ul>
+                </details>
+              </div>
+            </div>
+          </article>
+
+          <article id="rel_1_1_0" class="release-entry" data-scopes="app overlay packaging">
+            <div class="release-meta">
+              <a class="release-version-link" href="#rel_1_1_0">v1.1.0</a>
+              <time class="release-date" datetime="2026-12-15">15 Dec 2026</time>
+            </div>
+
+            <div class="release-card">
+              <h2 class="release-headline">Signed APT repository, slide-over settings, and audio trim studio</h2>
+              <p class="release-summary">
+                Added Ed25519 signed APT updates, a slide-out settings drawer, shared MP3 trim library, and 6-slot screen placement.
+              </p>
+
+              <div class="release-accordions">
+                <details class="change-group" data-group-scope="app overlay packaging">
+                  <summary class="change-summary">
+                    <span class="change-summary-title">Improvements <span class="change-count">(4)</span></span>
+                    <svg class="change-chevron" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+                      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6" />
+                    </svg>
+                  </summary>
+                  <ul class="change-items">
+                    <li class="change-item" data-scope="packaging"><strong>Signed APT Repo:</strong> SHA-256 package indexes and Ed25519 GPG Release signatures.</li>
+                    <li class="change-item" data-scope="app"><strong>Audio Library &amp; Trimmer:</strong> Import MP3 clips once and trim 0–15s ranges visually.</li>
+                    <li class="change-item" data-scope="overlay"><strong>6-Position Placement:</strong> Corner/center presets with live bounce preview and adaptive layout.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Effects FPS Boost:</strong> Smoother frame pacing for Aurora, Prism Edge, Stardust, and Wave.</li>
+                  </ul>
+                </details>
+
+                <details class="change-group" data-group-scope="app overlay">
+                  <summary class="change-summary">
+                    <span class="change-summary-title">Fixes <span class="change-count">(2)</span></span>
+                    <svg class="change-chevron" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+                      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6" />
+                    </svg>
+                  </summary>
+                  <ul class="change-items">
+                    <li class="change-item" data-scope="app"><strong>Clip Dropdown Sync:</strong> Imported MP3 clips immediately appear in all tone selectors.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Avatar Close Control:</strong> Restored per-avatar dismiss button when multiple chats stack.</li>
+                  </ul>
+                </details>
+              </div>
+            </div>
+          </article>
+
+          <article id="rel_1_0_0" class="release-entry" data-scopes="app overlay">
+            <div class="release-meta">
+              <a class="release-version-link" href="#rel_1_0_0">v1.0.0</a>
+              <time class="release-date" datetime="2026-12-15">15 Dec 2026</time>
+            </div>
+
+            <div class="release-card">
+              <h2 class="release-headline">Initial release for WhatsApp Web and Microsoft Teams</h2>
+              <p class="release-summary">
+                First Linux package featuring floating notification heads, inline quick reply, persistent sessions, and priority sound rules.
+              </p>
+
+              <div class="release-accordions">
+                <details class="change-group" data-group-scope="app overlay">
+                  <summary class="change-summary">
+                    <span class="change-summary-title">Core Features <span class="change-count">(3)</span></span>
+                    <svg class="change-chevron" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+                      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6" />
+                    </svg>
+                  </summary>
+                  <ul class="change-items">
+                    <li class="change-item" data-scope="app"><strong>Dual Chat Hub:</strong> Isolated persistent sessions for WhatsApp Web and Microsoft Teams.</li>
+                    <li class="change-item" data-scope="overlay"><strong>Floating Reply Overlay:</strong> Compact avatar heads with bounce entrance and reply input.</li>
+                    <li class="change-item" data-scope="app"><strong>Custom Alerts:</strong> Synthesized sound presets and priority contact overrides.</li>
+                  </ul>
+                </details>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div id="empty_search_state" class="empty-search-state" role="status" aria-live="polite">
+          No releases match your filter. Clear search or switch back to <strong>All</strong>.
+        </div>
+      </div>
+
+      <aside class="toc-sidebar" aria-label="On this page">
+        <div class="toc-heading">On this page</div>
+        <ul id="toc_list" class="toc-list">
+          <li><a class="toc-link" href="#rel_1_3_0" aria-current="location">v1.3.0</a></li>
+          <li><a class="toc-link" href="#rel_1_2_0">v1.2.0</a></li>
+          <li><a class="toc-link" href="#rel_1_1_1">v1.1.1</a></li>
+          <li><a class="toc-link" href="#rel_1_1_0">v1.1.0</a></li>
+          <li><a class="toc-link" href="#rel_1_0_0">v1.0.0</a></li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>NotchChat · Built by Moses Risgian</span>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>
