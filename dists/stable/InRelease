@@ -1,0 +1,25 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Wed, 30 Dec 2026 06:05:28 +0000
+Label: NotchChat
+Origin: NotchChat
+Suite: stable
+SHA256:
+ 4cb046948e9f7d752868779f88895c6c9f4a5aa48d904155218cc669c62c9e1c              581 main/binary-amd64/Packages
+ 960ec13a23ae905ff2a8dcb45d5408d0e0354a6d6d099e3010a6c69807f91665              393 main/binary-amd64/Packages.gz
+ cb8cc3abf05522ab2db3caf244494b0c614bd6a72b660cff35c842e32d24df5b               87 main/binary-amd64/Release
+SHA512:
+ 576fb5c068b72f834115504e88b2deff923cce93e04c2dcbeeffd7b74314901f9fc7a3627e605cdd4a85a5d5f2cbefdd97b94a5489be8c4416d6ad0c2feb202d              581 main/binary-amd64/Packages
+ 47ae22e49c72fa9429d3cec51564b3b5991cabc1b1b89abdc227f8b482bc3d40fd5b3f654a5f567d3308a8b1b03a934bd43dba196df7e2635bda5665bae9d402              393 main/binary-amd64/Packages.gz
+ c82e00cd3e0f9f14cd0717edd2a24c4947d3c097058ba7801e6a520686d3158065d32ff4b60d9035af63070c31f5f2978ec3d3d5b9bdde09b34fb03b994d03a8               87 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYIAB0WIQReunmlaNLC8ywUOrHIdic+jXKp8wUCazSfKAAKCRDIdic+jXKp
+8wb3AP4laVI2d41pvqg/17rel5izVoIUsPPAep/cdq/fYeDsHgEAjYhfMKUzR0m7
+GpoYvhmRO45rvtyk1ZQ7p2MvsFFCIwE=
+=IqAX
+-----END PGP SIGNATURE-----
